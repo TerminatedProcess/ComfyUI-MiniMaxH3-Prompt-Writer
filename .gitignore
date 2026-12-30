@@ -13,3 +13,4 @@ standalone/data/tmp/
 # Durable studio session state (see backend/session_store.py)
 data/
 krea2-prompting/
+.claude/
